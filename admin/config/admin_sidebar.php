@@ -29,6 +29,7 @@ function renderAdminSidebar(string $activePage = ""): void
         ]
         : [
             ["dashboard.php", "📊", "Dashboard", $adminRoot . "/dashboard.php"],
+            ["ai_assistant.php", "✨", "Assistant IA", $adminRoot . "/ai_assistant.php"],
             ["homepage_editor.php", "🖥️", "Page d'accueil", $adminRoot . "/homepage_editor.php"],
             ["navbar.php", "🧭", "Navigation du site", $adminRoot . "/navbar.php"],
             ["users/users.php", "👥", "Utilisateurs", $adminRoot . "/users/users.php"],
